@@ -23,11 +23,11 @@
 
 1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananadify_readme_api_key)。
 2. 找到 **通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。本教程需要核对 **Nano Banana** 的调用权限、余额和当前价格。
-3. 要用已有 Key，点击图中 **①复制**。要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
+3. 如果 **通用应用** 卡片上没有 Key，先点击 **创建 API Key**。然后点击图中 **①复制** 使用当前 Key；要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
 
 ![复制已有Key或打开管理密钥](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/get-api-key-en.png)
 
-4. 填名称，例如 `Dify tutorial`，按需设置用量、过期时间和 API 限制，点击 **创建**，再从列表或应用页复制 Key。如果启用了 **Allowed APIs / 允许的 API**，应同时包含本例所需的生成和任务查询接口：`/nano-banana/images`, `/nano-banana/tasks`。
+4. 为单独创建的 Key 填名称，例如 `Dify tutorial`，按需设置用量、过期时间和 API 限制，点击 **创建**，再从列表或应用页复制 Key。如果启用了 **Allowed APIs / 允许的 API**，应同时包含本例所需的生成和任务查询接口：`/nano-banana/images`, `/nano-banana/tasks`。
 
 ![创建独立的Dify凭据](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/create-api-key-en.png)
 
@@ -68,6 +68,8 @@ A single teal ceramic cube on a plain cream background, studio product photograp
 ```
 
 编辑图片时选择 **Nano Banana Edit Image**，参考图片链接填 JSON 数组，例如 `["https://your-domain.example/input.png"]`，再描述需要的修改。示例域名不是可用素材，必须换成自己的可访问图片；不同模型变体分别核对权限与价格。
+
+源码版本 0.0.7 的编辑工具默认留空 **画面比例**，保留第一张参考图的比例；已保存工作流中显式选择的比例会继续生效。`nano-banana`、`nano-banana-2-lite` 及各自的 `:official` 变体仅支持 `1K`，不兼容的分辨率会在提交前报错。生成工具的默认值不变。源码更新与市场发布是两个独立步骤，请核对已安装版本。
 
 ![填写实际参数](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/03-configure.png)
 
