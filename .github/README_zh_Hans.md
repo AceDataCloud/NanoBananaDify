@@ -2,22 +2,17 @@
 
 # Nano Banana Dify 插件：手把手教程
 
-**Nano Banana** 是可独立安装的 Ace 服务集成，不代表 Nano Banana 官方账号或背书。插件免费，实际请求按 Ace 账号权限和当前价格计费。
+**Nano Banana by Ace Data Cloud** 是 Ace Data Cloud 的独立集成。Ace Data Cloud 未声称与 Google 存在隶属关系或获得背书。插件免费，API 请求按 Ace Data Cloud 账号权限和当前价格计费。
 
-**0.0.5 版本说明：**安装此版本后可看到明确的提供方标题、市场分类和界面内 Applications 获取 Key 链接。请核对工作区版本及[市场入口](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)；市场或已安装旧包可能仍显示此前标题。保留的截图是真实历史界面，不是本次元数据更新的新截图。
-
-输入提示词，生成一张 Nano Banana 图片。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。截图来自 Dify CE 1.17.1 英文界面；新版本可能调整菜单位置。
+输入提示词，生成一张 Nano Banana 图片。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。凭据界面会因 Dify 版本而异。
 
 [English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananadify_readme_pricing)
 
-
 ## 1. 安装正确的插件
 
-打开 [Nano Banana 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。在 Dify 打开 **Integrations → Tools → Tool Plugin → Nano Banana**。
+打开 [Nano Banana 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。在 Dify 打开 **Integrations → Tools → Tool Plugin → Nano Banana by Ace Data Cloud**。
 
 如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
-
-![Installed Nano Banana plugin](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/01-installed.png)
 
 ## 2. 获取能调用该服务的 API Key
 
@@ -35,7 +30,7 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 
 ## 3. 在 Dify 中保存凭据
 
-1. 进入 **Integrations → Tools → Tool Plugin → Nano Banana**。
+1. 进入 **Integrations → Tools → Tool Plugin → Nano Banana by Ace Data Cloud**。
 2. 点击 **API Key Authorization Configuration（API Key 授权配置）**。如果已有凭据，先点 **1 Authorization**，再进入配置。
 3. **Authorization Name（授权名称）**填写 `Ace Data Cloud`；**Ace Data Cloud Bearer Token** 填刚复制的 Key。
 4. 选择谁可以使用该凭据，点 **Save（保存）**。不要把 Key 放进提示词或导出的工作流。
@@ -48,9 +43,7 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 
 **Start → Nano Banana Generate Image（Nano Banana 生成图片） → Nano Banana Retrieve Task（查询任务） → Output**。
 
-把生成节点重命名为 **Nano Banana**，查询节点命名为 **Retrieve completed task**，便于对照截图。首跑先用固定参数，Start 不用加输入。生成节点的 **Retry on Failure（失败重试）**保持关闭。
-
-![节点连线总览](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/03-workflow.png)
+把生成节点重命名为 **Nano Banana**，查询节点命名为 **Retrieve completed task**，方便在输出节点识别两步。首跑先用固定参数，Start 不用加输入。生成节点的 **Retry on Failure（失败重试）**保持关闭。
 
 选中生成/调用节点，按表填写；没有列出的可选参数先留空。
 
@@ -69,15 +62,11 @@ A single teal ceramic cube on a plain cream background, studio product photograp
 
 编辑图片时选择 **Nano Banana Edit Image**，参考图片链接填 JSON 数组，例如 `["https://your-domain.example/input.png"]`，再描述需要的修改。示例域名不是可用素材，必须换成自己的可访问图片；不同模型变体分别核对权限与价格。
 
-源码版本 0.0.7 的编辑工具默认留空 **画面比例**，保留第一张参考图的比例；已保存工作流中显式选择的比例会继续生效。`nano-banana`、`nano-banana-2-lite` 及各自的 `:official` 变体仅支持 `1K`，不兼容的分辨率会在提交前报错。生成工具的默认值不变。源码更新与市场发布是两个独立步骤，请核对已安装版本。
-
-![填写实际参数](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/03-configure.png)
+源码版本 0.0.7 的编辑工具默认留空 **画面比例**，保留第一张参考图的比例；已保存工作流中显式选择的比例会继续生效。`nano-banana`、`nano-banana-2-lite` 及各自的 `:official` 变体仅支持 `1K`，不兼容的分辨率会在提交前报错。生成工具的默认值不变。生成或编辑时可明确选择 `auto`，由 API 根据提示词判断宽高比。请核对已安装版本。
 
 ## 5. 绑定同一个任务并等待结果
 
 选中 **Nano Banana Retrieve Task**。在 **Task ID（任务 ID）**框点击变量选择器（或输入 `/`），选择 **Nano Banana → task_id**。必须选生成节点的输出变量，不能把变量名称作为普通文字输入。**Wait up to seconds（最长等待秒数）**填 `240`，本例 Trace ID 留空。
-
-![选择生成节点的task_id变量](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/04-task-id.png)
 
 选中 **Output**，点击 **+** 添加以下输出，并从 **Retrieve completed task** 节点选择对应变量：
 
@@ -88,8 +77,6 @@ A single teal ceramic cube on a plain cream background, studio product photograp
 | task_id | task_id | String |
 | media_urls | media_urls | Array[String] |
 | result | result | Object |
-
-![输出变量映射](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/05-output.png)
 
 点击 **Test Run → Start Run**。如果 240 秒内未生成完，返回 `status=pending` 是正常情况。**不要重跑整个工作流**，否则会再次提交生成。复制已有 task_id，另建 **Start → Nano Banana Retrieve Task → Output**，Task ID 填原来的值，等待填 0 或 240；只查询这个任务，直到 `status=succeeded` 且 `success=true`，再打开 `media_urls` 中的链接。Dify 流程绿色成功不等于服务任务已经完成。
 
@@ -106,8 +93,6 @@ A single teal ceramic cube on a plain cream background, studio product photograp
   ]
 }
 ```
-
-![真实Dify成功结果](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/06-result.png)
 
 2026年10月11日通过官方 Marketplace 安装0.0.2后，在真实Dify工作流生成成功并返回1024×1024图片。你的任务ID和链接会不同。
 
