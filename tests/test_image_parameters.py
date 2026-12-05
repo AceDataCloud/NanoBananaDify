@@ -71,10 +71,15 @@ def test_edit_omits_unspecified_ratio(monkeypatch, registration, ui_defaults, pa
     assert body["resolution"] == "1K"
 
 
-@pytest.mark.parametrize("ratio", ["1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"])
+@pytest.mark.parametrize("ratio", ["auto", "1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"])
 def test_edit_keeps_explicit_workflow_ratio(monkeypatch, registration, ratio):
     body = invoke_image(monkeypatch, registration, "edit", {"aspect_ratio": ratio})
     assert body["aspect_ratio"] == ratio
+
+
+def test_generate_passes_explicit_auto_ratio(monkeypatch, registration):
+    body = invoke_image(monkeypatch, registration, "generate", {"aspect_ratio": "auto"})
+    assert body["aspect_ratio"] == "auto"
 
 
 def test_generation_defaults_are_unchanged(monkeypatch, registration):

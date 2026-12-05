@@ -31,7 +31,7 @@ ENDPOINTS = {
                 "count": {"type": "integer", "minimum": 1, "maximum": 4},
                 "aspect_ratio": {
                     "type": "string",
-                    "enum": ["1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
+                    "enum": ["auto", "1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
                 },
                 "resolution": {"type": "string", "enum": ["1K", "2K", "4K"]},
                 "callback_url": {"type": "string"},
@@ -59,7 +59,7 @@ ENDPOINTS = {
             "count": {"type": "integer", "minimum": 1, "maximum": 4},
             "aspect_ratio": {
                 "type": "string",
-                "enum": ["1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
+                "enum": ["auto", "1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
             },
             "resolution": {"type": "string", "enum": ["1K", "2K", "4K"]},
             "callback_url": {"type": "string"},
@@ -105,7 +105,7 @@ ENDPOINTS = {
                 "count": {"type": "integer", "minimum": 1, "maximum": 4},
                 "aspect_ratio": {
                     "type": "string",
-                    "enum": ["1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
+                    "enum": ["auto", "1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
                 },
                 "resolution": {"type": "string", "enum": ["1K", "2K", "4K"]},
                 "callback_url": {"type": "string"},
@@ -133,7 +133,7 @@ ENDPOINTS = {
             "count": {"type": "integer", "minimum": 1, "maximum": 4},
             "aspect_ratio": {
                 "type": "string",
-                "enum": ["1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
+                "enum": ["auto", "1:1", "3:2", "2:3", "16:9", "9:16", "4:3", "3:4"],
             },
             "resolution": {"type": "string", "enum": ["1K", "2K", "4K"]},
             "callback_url": {"type": "string"},
