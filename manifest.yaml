@@ -1,4 +1,4 @@
-version: 0.1.2
+version: 0.1.3
 type: plugin
 author: acedatacloud
 name: nano-banana
@@ -12,8 +12,8 @@ description:
   ja_JP: Ace Data Cloud Nano Banana Images API を使って画像生成・編集を行います。
   zh_Hans: 通过 Ace Data Cloud 的独立 Nano Banana 集成生成及编辑图片。
   pt_BR: Gere e edite imagens via Ace Data Cloud Nano Banana Images API.
-icon: icon.png
-icon_dark: icon.png
+icon: icon.jpg
+icon_dark: icon.jpg
 tags:
   - image
 resource:
