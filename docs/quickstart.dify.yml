@@ -4,7 +4,7 @@ app:
   icon_background: null
   icon_type: emoji
   mode: workflow
-  name: Nano Banana Marketplace 0.0.2 Acceptance
+  name: Nano Banana Workflow
   use_icon_as_answer_icon: false
 dependencies: []
 kind: app
