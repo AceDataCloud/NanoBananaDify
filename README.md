@@ -1,16 +1,14 @@
-# Nano Banana for Dify: step-by-step guide
-
-> **Version note:** This guide uses the current source package's display name. Older Marketplace versions and historical screenshots may show an earlier name. Check the publisher `acedatacloud` when installing.
+# Nano Banana for Dify
 
 **Nano Banana** is an independent integration. Ace Data Cloud claims no affiliation with or endorsement by Google. The plugin is free. API requests follow your Ace Data Cloud account permissions and current pricing.
 
-Generate one Nano Banana image from a prompt. This guide takes you from your first API key to the result in a Dify Workflow. Credential screens may look different depending on your Dify version.
+Generate one Nano Banana image from a prompt.
 
 [Read in Simplified Chinese](https://github.com/AceDataCloud/NanoBananaDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
-## 1. Install the correct plugin
+## 1. Install
 
-Open [Nano Banana by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In Dify, open **Integrations → Tools → Tool Plugin → Nano Banana**.
+Open [Nano Banana](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana) in Dify Marketplace, choose **Install**, and select your workspace. In Dify, open **Integrations → Tools → Tool Plugin → Nano Banana**.
 
 If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
 
@@ -94,7 +92,7 @@ A completed result has this shape (the URL below illustrates the field; use your
 }
 ```
 
-Version 0.0.3 adds `nano-banana-2.1` to generation and editing. Select it in **Model**; 1K, 2K and 4K are available. The default remains `nano-banana-2-lite`. Check current model pricing before switching.
+For generation or editing, select `nano-banana-2.1` in **Model** to use 1K, 2K or 4K. The default is `nano-banana-2-lite`. Check current pricing before switching.
 
 [Download the ready-to-import workflow](https://github.com/AceDataCloud/NanoBananaDify/raw/refs/heads/main/docs/quickstart.dify.yml). Install this plugin first, import the workflow in Studio, then configure your own credential.
 
