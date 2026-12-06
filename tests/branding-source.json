@@ -1,4 +1,6 @@
 {
-  "source": "Original Ace Data Cloud artwork using a curved image and two reference points",
-  "sha256": "037a5ef11340cb8652f5da523457cea791ac807e85f28a2966951a3b0de55dd0"
+  "source": "https://github.com/AceDataCloud/Nexior/blob/6efc2886bb9d633d77977cd5410e8097f84f0dae/src/constants/nanobanana.ts",
+  "url": "https://cdn.acedata.cloud/859plc.jpg",
+  "sha256": "047c3d1a8252a18ccfb65ac09f3f1e2a87ea70525db01fd54f5d70bc312d9814",
+  "matches_marketplace_release": "https://marketplace.dify.ai/plugin/acedatacloud/nano-banana"
 }
