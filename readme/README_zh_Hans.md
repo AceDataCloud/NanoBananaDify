@@ -1,14 +1,14 @@
-# Nano Banana Dify 插件：手把手教程
+# Nano Banana Dify 插件
 
 **Nano Banana** 是 Ace Data Cloud 的独立集成。Ace Data Cloud 未声称与 Google 存在隶属关系或获得背书。插件免费，API 请求按 Ace Data Cloud 账号权限和当前价格计费。
 
-输入提示词，生成一张 Nano Banana 图片。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。凭据界面会因 Dify 版本而异。
+输入提示词，生成一张 Nano Banana 图片。
 
 [English](https://github.com/AceDataCloud/NanoBananaDify/blob/main/README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
-## 1. 安装正确的插件
+## 1. 安装插件
 
-打开 [Nano Banana 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。在 Dify 打开 **Integrations → Tools → Tool Plugin → Nano Banana**。
+在 Dify Marketplace 打开 [Nano Banana](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，点击 **Install（安装）**并选择工作区。在 Dify 中打开 **Integrations → Tools → Tool Plugin → Nano Banana**。
 
 如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
 
