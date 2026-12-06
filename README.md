@@ -2,7 +2,9 @@
 
 Generate a Nano Banana image from a prompt or edit an image using a reference and an instruction. **Nano Banana** is an independent integration. Ace Data Cloud claims no affiliation with or endorsement by Google.
 
-[Simplified Chinese](https://github.com/AceDataCloud/NanoBananaDify/blob/main/readme/README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/44fa6ed2-1ad1-4c7e-a8bd-30002728c0d1?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/main/docs/quickstart.dify.yml)
+[Simplified Chinese](https://github.com/AceDataCloud/NanoBananaDify/blob/main/readme/README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/44fa6ed2-1ad1-4c7e-a8bd-30002728c0d1?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+
+> **Generate your first image.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/v0.1.3/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the image link in `media_urls`. If the task is pending, look up the original `task_id`.
 
 ## 1. Install
 
@@ -99,8 +101,6 @@ A completed result has this shape (the URL below illustrates the field; use your
 ```
 
 For generation or editing, select `nano-banana-2.1` in **Model** to use 1K, 2K or 4K. The default is `nano-banana-2-lite`. Check current pricing before switching.
-
-[Download the ready-to-import workflow](https://github.com/AceDataCloud/NanoBananaDify/raw/refs/heads/main/docs/quickstart.dify.yml). Install this plugin first, import the workflow in Studio, then configure your own credential.
 
 ## Troubleshooting
 
