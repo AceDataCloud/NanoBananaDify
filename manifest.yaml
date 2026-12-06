@@ -1,12 +1,12 @@
-version: 0.0.11
+version: 0.0.12
 type: plugin
 author: acedatacloud
 name: nano-banana
 label:
-  en_US: Nano Banana by Ace Data Cloud
-  ja_JP: Nano Banana by Ace Data Cloud
-  zh_Hans: Nano Banana（Ace Data Cloud）
-  pt_BR: Nano Banana por Ace Data Cloud
+  en_US: Nano Banana
+  ja_JP: Nano Banana
+  zh_Hans: Nano Banana
+  pt_BR: Nano Banana
 description:
   en_US: Generate and edit images with the independent Ace Data Cloud integration for Nano Banana.
   ja_JP: Ace Data Cloud Nano Banana Images API を使って画像生成・編集を行います。
