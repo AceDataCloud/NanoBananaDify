@@ -2,21 +2,21 @@
 
 # Nano Banana Dify 插件：手把手教程
 
-**Nano Banana by Ace Data Cloud** 是 Ace Data Cloud 的独立集成。Ace Data Cloud 未声称与 Google 存在隶属关系或获得背书。插件免费，API 请求按 Ace Data Cloud 账号权限和当前价格计费。
+**Nano Banana** 是 Ace Data Cloud 的独立集成。Ace Data Cloud 未声称与 Google 存在隶属关系或获得背书。插件免费，API 请求按 Ace Data Cloud 账号权限和当前价格计费。
 
 输入提示词，生成一张 Nano Banana 图片。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。凭据界面会因 Dify 版本而异。
 
-[English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananadify_readme_pricing)
+[English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. 安装正确的插件
 
-打开 [Nano Banana 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。在 Dify 打开 **Integrations → Tools → Tool Plugin → Nano Banana by Ace Data Cloud**。
+打开 [Nano Banana 官方市场页](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana)，确认作者是 **acedatacloud**，点击 **Install（安装）**并选择你的 Dify 工作区。在 Dify 打开 **Integrations → Tools → Tool Plugin → Nano Banana**。
 
 如果无法访问市场，请让 Dify 管理员检查安装权限和网络；插件需要能通过 HTTPS 连接 `api.acedata.cloud`。
 
 ## 2. 获取能调用该服务的 API Key
 
-1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=nanobananadify_readme_api_key)。
+1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen)。
 2. 找到 **通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。本教程需要核对 **Nano Banana** 的调用权限、余额和当前价格。
 3. 如果 **通用应用** 卡片上没有 Key，先点击 **创建 API Key**。然后点击图中 **①复制** 使用当前 Key；要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
 
@@ -30,7 +30,7 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 
 ## 3. 在 Dify 中保存凭据
 
-1. 进入 **Integrations → Tools → Tool Plugin → Nano Banana by Ace Data Cloud**。
+1. 进入 **Integrations → Tools → Tool Plugin → Nano Banana**。
 2. 点击 **API Key Authorization Configuration（API Key 授权配置）**。如果已有凭据，先点 **1 Authorization**，再进入配置。
 3. **Authorization Name（授权名称）**填写 `Ace Data Cloud`；**Ace Data Cloud Bearer Token** 填刚复制的 Key。
 4. 选择谁可以使用该凭据，点 **Save（保存）**。不要把 Key 放进提示词或导出的工作流。
