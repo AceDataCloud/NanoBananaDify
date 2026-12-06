@@ -8,7 +8,13 @@ Generate a Nano Banana image from a prompt or edit an image using a reference an
 
 ## 1. Install
 
-Install [Nano Banana](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana) from Dify Marketplace. For a local install, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/NanoBananaDify/releases/latest) and choose **Plugins → Install Plugins → Local Package** if your workspace supports local packages. In the Marketplace version, search for publisher `acedatacloud` and plugin ID `nano-banana`.
+### Install from Dify Marketplace
+
+Open [Nano Banana](https://marketplace.dify.ai/plugin/acedatacloud/nano-banana) in Dify Marketplace, select **Install**, and choose your workspace. In the plugin list, look for publisher `acedatacloud` and plugin ID `nano-banana`.
+
+### Install a local package
+
+If your workspace allows local packages, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/NanoBananaDify/releases/latest). In Dify, choose **Plugins → Install Plugins → Local Package** and upload the file.
 
 The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
