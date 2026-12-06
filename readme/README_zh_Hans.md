@@ -2,7 +2,9 @@
 
 用提示词生成 Nano Banana 图片，或结合参考图和文字指令编辑图片。**Nano Banana** 是 Ace Data Cloud 的独立集成。Ace Data Cloud 未声称与 Google 存在隶属关系或获得背书。
 
-[English](https://github.com/AceDataCloud/NanoBananaDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/44fa6ed2-1ad1-4c7e-a8bd-30002728c0d1?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [下载工作流](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/main/docs/quickstart.dify.yml)
+[English](https://github.com/AceDataCloud/NanoBananaDify/blob/main/README.md) · [服务和价格](https://platform.acedata.cloud/services/44fa6ed2-1ad1-4c7e-a8bd-30002728c0d1?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+
+> **第一次出图**：安装插件并配置 Ace API Key，在 Studio [导入示例工作流](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/v0.1.3/docs/quickstart.dify.yml)，选择凭据并点击 **Test Run**。打开 `media_urls` 里的图片链接。任务进行中时，用原 `task_id` 查询。
 
 ## 1. 安装插件
 
@@ -101,8 +103,6 @@ A single teal ceramic cube on a plain cream background, studio product photograp
 2026年10月11日通过官方 Marketplace 安装0.0.2后，在真实Dify工作流生成成功并返回1024×1024图片。你的任务ID和链接会不同。
 
 0.0.3 在生成和编辑中增加 `nano-banana-2.1`，在 **Model** 中选择，支持 1K、2K、4K。默认仍为 `nano-banana-2-lite`；切换前核对当前计费。
-
-[下载可导入工作流](https://github.com/AceDataCloud/NanoBananaDify/raw/refs/heads/main/docs/quickstart.dify.yml)。先安装插件，再到 Studio 导入并配置自己的凭据。
 
 ## 常见问题
 
